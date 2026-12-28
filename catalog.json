@@ -84,6 +84,26 @@
           "href": "Unit_Conversion_Privacy_Policy/support.html"
         }
       ]
+    },
+    {
+      "folder": "XYReminders_Privacy_Policy",
+      "title": "XYReminders",
+      "summary": "How XYReminders handles your lists, documents, location and optional AI planning.",
+      "updated": "December 27, 2026",
+      "symbol": "doc",
+      "href": "XYReminders_Privacy_Policy/",
+      "documents": [
+        {
+          "file": "index.html",
+          "title": "XYReminders Privacy Policy",
+          "href": "XYReminders_Privacy_Policy/"
+        },
+        {
+          "file": "support.html",
+          "title": "Support",
+          "href": "XYReminders_Privacy_Policy/support.html"
+        }
+      ]
     }
   ]
 }
